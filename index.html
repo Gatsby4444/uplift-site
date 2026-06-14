@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpLift – Création de Sites Web Professionnels</title>
+    <meta name="description" content="Agence de création de sites web modernes, optimisés et sur mesure. Du site vitrine à la refonte complète, nous accompagnons votre projet de A à Z.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- LOADER ANTI-FOUC -->
+    <style id="loader-styles">
+        #page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #050505;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        #page-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loader-logo {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 2rem;
+        }
+
+        body.loading > *:not(#page-loader):not(script) {
+            visibility: hidden;
+        }
+
+        body.loading {
+            overflow: hidden;
+        }
+    </style>
+    
+    <link rel="stylesheet" href="index.css">
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+    <!-- ===== LOADER ===== -->
+    <div id="page-loader">
+        <div class="loader-logo">UpLift</div>
+        <!-- CPU Architecture Loader -->
+        <svg class="loader-cpu-svg" viewBox="0 0 200 100" width="240" height="120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <!-- Paths pour animateMotion -->
+                <path id="lp1" d="M 10 20 h 79.5 q 5 0 5 5 v 30"/>
+                <path id="lp2" d="M 180 10 h -69.7 q -5 0 -5 5 v 30"/>
+                <path id="lp3" d="M 130 20 v 21.8 q 0 5 -5 5 h -10"/>
+                <path id="lp4" d="M 170 80 v -21.8 q 0 -5 -5 -5 h -50"/>
+                <path id="lp5" d="M 135 65 h 15 q 5 0 5 5 v 10 q 0 5 -5 5 h -39.8 q -5 0 -5 -5 v -20"/>
+                <path id="lp6" d="M 94.8 95 v -36"/>
+                <path id="lp7" d="M 88 88 v -15 q 0 -5 -5 -5 h -10 q -5 0 -5 -5 v -5 q 0 -5 5 -5 h 14"/>
+                <path id="lp8" d="M 30 30 h 25 q 5 0 5 5 v 6.5 q 0 5 5 5 h 20"/>
+                <!-- Gradients -->
+                <radialGradient id="lg-blue" fx="1"><stop offset="0%" stop-color="#00E8ED"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-yellow" fx="1"><stop offset="0%" stop-color="#FFD800"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-pink" fx="1"><stop offset="0%" stop-color="#FF008B"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-white" fx="1"><stop offset="0%" stop-color="white"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-green" fx="1"><stop offset="0%" stop-color="#22c55e"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-orange" fx="1"><stop offset="0%" stop-color="#f97316"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-cyan" fx="1"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <radialGradient id="lg-rose" fx="1"><stop offset="0%" stop-color="#f43f5e"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                <filter id="ld-glow" x="-80%" y="-80%" width="260%" height="260%">
+                    <feGaussianBlur stdDeviation="2" result="blur"/>
+                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <filter id="ld-shadow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feDropShadow dx="1.5" dy="1.5" stdDeviation="1" flood-color="black" flood-opacity="0.15"/>
+                </filter>
+                <linearGradient id="ld-conn" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#4F4F4F"/>
+                    <stop offset="60%" stop-color="#121214"/>
+                </linearGradient>
+                <linearGradient id="ld-text" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#666">
+                        <animate attributeName="offset" values="-2;-1;0" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+                    </stop>
+                    <stop offset="25%" stop-color="white">
+                        <animate attributeName="offset" values="-1;0;1" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+                    </stop>
+                    <stop offset="50%" stop-color="#666">
+                        <animate attributeName="offset" values="0;1;2" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+                    </stop>
+                </linearGradient>
+                <marker id="ld-marker" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="18" markerHeight="18">
+                    <circle cx="5" cy="5" r="2" fill="black" stroke="#333" stroke-width="0.5">
+                        <animate attributeName="r" values="0;3;2" dur="0.5s"/>
+                    </circle>
+                </marker>
+            </defs>
+
+            <!-- Paths tracés -->
+            <g stroke="#2a2a2a" fill="none" stroke-width="0.3" stroke-dasharray="100 100" pathLength="100" marker-start="url(#ld-marker)">
+                <path d="M 10 20 h 79.5 q 5 0 5 5 v 30"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 180 10 h -69.7 q -5 0 -5 5 v 30"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 130 20 v 21.8 q 0 5 -5 5 h -10"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 170 80 v -21.8 q 0 -5 -5 -5 h -50"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 135 65 h 15 q 5 0 5 5 v 10 q 0 5 -5 5 h -39.8 q -5 0 -5 -5 v -20"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 94.8 95 v -36"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 88 88 v -15 q 0 -5 -5 -5 h -10 q -5 0 -5 -5 v -5 q 0 -5 5 -5 h 14"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+                <path d="M 30 30 h 25 q 5 0 5 5 v 6.5 q 0 5 5 5 h 20"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25,0.1,0.5,1"/></path>
+            </g>
+
+            <!-- Connexions CPU -->
+            <g fill="url(#ld-conn)">
+                <rect x="93" y="37" width="2.5" height="5" rx="0.7"/>
+                <rect x="104" y="37" width="2.5" height="5" rx="0.7"/>
+                <rect x="116.3" y="44" width="2.5" height="5" rx="0.7" transform="rotate(90 116.25 45.5)"/>
+                <rect x="122.8" y="44" width="2.5" height="5" rx="0.7" transform="rotate(90 116.25 45.5)"/>
+                <rect x="104" y="16" width="2.5" height="5" rx="0.7" transform="rotate(180 105.25 39.5)"/>
+                <rect x="114.5" y="16" width="2.5" height="5" rx="0.7" transform="rotate(180 105.25 39.5)"/>
+                <rect x="80" y="-13.6" width="2.5" height="5" rx="0.7" transform="rotate(270 115.25 19.5)"/>
+                <rect x="87" y="-13.6" width="2.5" height="5" rx="0.7" transform="rotate(270 115.25 19.5)"/>
+            </g>
+
+            <!-- Boîtier CPU -->
+            <rect x="85" y="40" width="30" height="20" rx="2" fill="#181818" filter="url(#ld-shadow)"/>
+            <text x="92" y="52.5" font-size="7" fill="url(#ld-text)" font-weight="600" letter-spacing="0.05em" font-family="monospace">CPU</text>
+
+            <!-- Points lumineux animés -->
+            <circle r="5" fill="url(#lg-blue)" filter="url(#ld-glow)">
+                <animateMotion dur="2.5s" repeatCount="indefinite"><mpath href="#lp1"/></animateMotion>
+            </circle>
+            <circle r="5" fill="url(#lg-yellow)" filter="url(#ld-glow)">
+                <animateMotion dur="3s" repeatCount="indefinite" begin="0.5s"><mpath href="#lp2"/></animateMotion>
+            </circle>
+            <circle r="4" fill="url(#lg-pink)" filter="url(#ld-glow)">
+                <animateMotion dur="1.8s" repeatCount="indefinite" begin="1s"><mpath href="#lp3"/></animateMotion>
+            </circle>
+            <circle r="4" fill="url(#lg-white)" filter="url(#ld-glow)">
+                <animateMotion dur="2s" repeatCount="indefinite" begin="0.3s"><mpath href="#lp4"/></animateMotion>
+            </circle>
+            <circle r="5" fill="url(#lg-green)" filter="url(#ld-glow)">
+                <animateMotion dur="3.5s" repeatCount="indefinite" begin="0.8s"><mpath href="#lp5"/></animateMotion>
+            </circle>
+            <circle r="4" fill="url(#lg-orange)" filter="url(#ld-glow)">
+                <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.2s"><mpath href="#lp6"/></animateMotion>
+            </circle>
+            <circle r="4" fill="url(#lg-cyan)" filter="url(#ld-glow)">
+                <animateMotion dur="2.2s" repeatCount="indefinite" begin="1.2s"><mpath href="#lp7"/></animateMotion>
+            </circle>
+            <circle r="4" fill="url(#lg-rose)" filter="url(#ld-glow)">
+                <animateMotion dur="1.9s" repeatCount="indefinite" begin="0.6s"><mpath href="#lp8"/></animateMotion>
+            </circle>
+        </svg>
+    </div>
+
+    <!-- ===== CURSOR CUSTOM ===== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="header-blur"></div>
+        <div class="header-content">
+            <a href="/" class="header-logo">
+                <span class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#logoGrad)"/>
+                        <path d="M10 16L14 20L22 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#6366f1"/>
+                                <stop offset="0.5" stop-color="#8b5cf6"/>
+                                <stop offset="1" stop-color="#ec4899"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <span class="logo-text">UpLift<span class="logo-accent">Web</span></span>
+            </a>
+            <nav class="header-nav">
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#tarifs" class="nav-link">Tarifs</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#" class="nav-link" id="devisNavLink">Devis</a>
+                <!-- Bouton connexion (non connecte) -->
+                <button class="nav-btn login-btn" id="loginBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <span id="loginBtnText">Connexion</span>
+                </button>
+                <!-- Menu utilisateur (connecte) -->
+                <div class="user-menu hidden" id="userMenu">
+                    <button class="user-btn" id="userBtn">
+                        <span class="user-avatar" id="userAvatar">WC</span>
+                        <span class="user-name" id="userName">Mon compte</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown">
+                        <a href="/profile/" class="dropdown-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                            </svg>
+                            Mes devis
+                        </a>
+                        <button class="dropdown-item" id="logoutBtn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                                <polyline points="16 17 21 12 16 7"></polyline>
+                                <line x1="21" y1="12" x2="9" y2="12"></line>
+                            </svg>
+                            Deconnexion
+                        </button>
+                    </div>
+                </div>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#about" class="mobile-nav-link">À propos</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#tarifs" class="mobile-nav-link">Tarifs</a>
+            <a href="#faq" class="mobile-nav-link">FAQ</a>
+            <a href="#" class="mobile-nav-link" id="devisMobileLink">Demander un devis</a>
+            <!-- Bouton connexion (non connecte) -->
+            <button class="mobile-nav-link login-mobile-btn" id="loginMobileBtn">Connexion</button>
+            <!-- Bouton deconnexion (connecte) -->
+            <button class="mobile-nav-link logout-mobile hidden" id="logoutMobileBtn">Deconnexion</button>
+        </nav>
+    </div>
+
+    <!-- ===== SECTION 1: HERO / PRÉSENTATION AGENCE ===== -->
+    <section class="hero" id="hero">
+
+        <!-- Canvas WebGL — mesh gradient shader (palette sombre comme le template) -->
+        <canvas class="shader-canvas" id="shaderCanvas"></canvas>
+
+        <!-- Grille wireframe 60% opacité -->
+        <div class="shader-wireframe" aria-hidden="true"></div>
+
+        <!-- Filtres SVG (glass-filter, gooey, glass-distortion) -->
+        <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+            <defs>
+                <filter id="glass-filter" x="-50%" y="-50%" width="200%" height="200%">
+                    <feTurbulence baseFrequency="0.005" numOctaves="1" result="noise"/>
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.3"/>
+                    <feColorMatrix type="matrix" values="1 0 0 0 0.02 0 1 0 0 0.02 0 0 1 0 0.05 0 0 0 0.9 0"/>
+                </filter>
+                <filter id="gooey-filter" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+                    <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9" result="gooey"/>
+                    <feComposite in="SourceGraphic" in2="gooey" operator="atop"/>
+                </filter>
+                <filter id="glass-distortion" x="0%" y="0%" width="100%" height="100%" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.001 0.005" numOctaves="1" seed="17" result="turbulence"/>
+                    <feComponentTransfer in="turbulence" result="mapped">
+                        <feFuncR type="gamma" amplitude="1" exponent="10" offset="0.5"/>
+                        <feFuncG type="gamma" amplitude="0" exponent="1" offset="0"/>
+                        <feFuncB type="gamma" amplitude="0" exponent="1" offset="0.5"/>
+                    </feComponentTransfer>
+                    <feGaussianBlur in="turbulence" stdDeviation="3" result="softMap"/>
+                    <feSpecularLighting in="softMap" surfaceScale="5" specularConstant="1" specularExponent="100" lighting-color="white" result="specLight">
+                        <fePointLight x="-200" y="-200" z="300"/>
+                    </feSpecularLighting>
+                    <feComposite in="specLight" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="litImage"/>
+                    <feDisplacementMap in="SourceGraphic" in2="softMap" scale="200" xChannelSelector="R" yChannelSelector="G"/>
+                </filter>
+            </defs>
+        </svg>
+
+        <!-- Contenu hero — bottom-left (fidèle au template) -->
+        <main class="shader-hero-content">
+
+            <div class="shader-badge" data-scroll>
+                <div class="shader-badge-shine"></div>
+                <span>✨ Agence Web Créative</span>
+            </div>
+
+            <h1 class="shader-title" data-scroll>
+                <span class="shader-italic">Nous créons</span> des<br>
+                <span class="shader-light">sites web d'exception</span>
+            </h1>
+
+            <p class="shader-desc" data-scroll>
+                Nous créons des sites web modernes, optimisés et adaptés à vos besoins.
+                Du site simple à la refonte complète, nous accompagnons votre projet de A à Z.
+            </p>
+
+            <div class="shader-cta" data-scroll>
+                <!-- Liquid Glass Button — primaire -->
+                <a href="#" class="glass-btn" id="devisHeroBtn">
+                    <div class="glass-layer-blur"></div>
+                    <div class="glass-layer-white"></div>
+                    <div class="glass-layer-shine"></div>
+                    <span>Demander un devis</span>
+                </a>
+                <!-- Liquid Glass Button — outline -->
+                <a href="#services" class="glass-btn glass-btn-outline">
+                    <div class="glass-layer-white"></div>
+                    <div class="glass-layer-shine"></div>
+                    <span>Nos services</span>
+                </a>
+            </div>
+
+            <div class="shader-stats" data-scroll>
+                <div class="shader-stat">
+                    <span class="shader-stat-num stat-number" data-count="10">0</span>
+                    <span class="shader-stat-label">Projets réalisés</span>
+                </div>
+                <div class="shader-stat-sep"></div>
+                <div class="shader-stat">
+                    <span class="shader-stat-num stat-number" data-count="98">0</span><span class="shader-stat-num">%</span>
+                    <span class="shader-stat-label">Clients satisfaits</span>
+                </div>
+                <div class="shader-stat-sep"></div>
+                <div class="shader-stat">
+                    <span class="shader-stat-num stat-number" data-count="3">0</span><span class="shader-stat-num"> ans</span>
+                    <span class="shader-stat-label">D'expérience</span>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Cercle pulsant — bottom-right (comme le template) -->
+        <div class="shader-pulsing-wrapper" aria-hidden="true">
+            <svg class="shader-orbit-text" viewBox="0 0 100 100">
+                <defs>
+                    <path id="orbitPath" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/>
+                </defs>
+                <text font-size="7.5" fill="rgba(255,255,255,0.7)" font-family="inherit" letter-spacing="0.5">
+                    <textPath href="#orbitPath" startOffset="0%">
+                        UpLift Web • Agence Créative • UpLift Web • Agence •
+                    </textPath>
+                </text>
+            </svg>
+            <div class="shader-pulse-dot"></div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Scroll</span>
+        </div>
+
+    </section>
+
+    <!-- ===== SECTION 2: PRÉSENTATION CRÉATEUR ===== -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-wrapper" data-scroll>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="Portrait_Charles.webp" alt="Charles - Fondateur et Développeur Web">
+                        <div class="image-border"></div>
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-icon">👨‍💻</span>
+                        <span class="badge-text">Développeur Full-Stack</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="section-tag">à propos</span>
+                    <h2 class="about-title">
+                        Bonjour, je suis <span class="text-gradient">Charles</span>
+                    </h2>
+                    <p class="about-role">Fondateur & Développeur Web</p>
+                    <p class="about-text">
+                        Je suis Charles, fondateur et développeur web passionné. 
+                        Mon objectif : transformer vos idées en sites performants et élégants.
+                    </p>
+                    <p class="about-text">
+                        Avec plus de 3 ans d'expérience dans le développement web, 
+                        je mets mon expertise à votre service pour créer des expériences 
+                        digitales uniques et mémorables.
+                    </p>
+                    
+                    <div class="about-skills">
+                        <span class="skill-tag">HTML5/CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                    </div>
+                    
+                    <a href="#" class="btn btn-outline" id="devisAboutBtn">
+                        <span>Demandez un devis</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3: SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="section-tag">Nos Services</span>
+                <h2 class="section-title">
+                    Nos prestations couvrent tous vos <span class="text-gradient">besoins digitaux</span>
+                </h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 - Page web simple (POPULAIRE) -->
+                <div class="service-card featured" data-scroll>
+                    <div class="service-badge">Populaire</div>
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Page web simple</h3>
+                    <p class="service-desc">Création rapide et efficace pour présenter votre activité. Idéal pour une landing page ou un site one-page.</p>
+                    <div class="service-price">à partir de <strong>180 €</strong></div>
+                    <a href="#" class="service-cta devis-btn">
+                        <span>Demander un devis</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                
+                <!-- Service 2 - Site web complet -->
+                <div class="service-card" data-scroll>
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Site web complet</h3>
+                    <p class="service-desc">Conception intégrale, responsive, avec design personnalisé et fonctionnalités avancées.</p>
+                    <div class="service-price">à partir de <strong>498 €</strong></div>
+                    <a href="#" class="service-cta devis-btn">
+                        <span>Demander un devis</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                
+                <!-- Service 3 - Modifications site existant -->
+                <div class="service-card" data-scroll>
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Modifications site existant</h3>
+                    <p class="service-desc">Adaptation et amélioration de votre site actuel selon vos besoins spécifiques.</p>
+                    <div class="service-price"><strong>100 € à 400 €</strong></div>
+                    <a href="#" class="service-cta devis-btn">
+                        <span>Demander un devis</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Options supplémentaires -->
+            <div class="services-extras" data-scroll>
+                <h3 class="extras-title">Options supplémentaires</h3>
+                <div class="extras-grid">
+                    <div class="extra-item">
+                        <div class="extra-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <div class="extra-info">
+                            <span class="extra-name">Maintenance mensuelle</span>
+                            <span class="extra-price">48 € / mois</span>
+                        </div>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <div class="extra-info">
+                            <span class="extra-name">Hébergement</span>
+                            <span class="extra-price">19,10 € / mois</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4: TARIFS ===== -->
+    <section class="pricing" id="tarifs">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="section-tag">Tarifs</span>
+                <h2 class="section-title">
+                    Nos tarifs indicatifs pour <span class="text-gradient">évaluer votre projet</span>
+                </h2>
+            </div>
+            
+            <div class="pricing-table" data-scroll>
+                <div class="pricing-row pricing-header">
+                    <div class="pricing-service">Prestation</div>
+                    <div class="pricing-price">Prix</div>
+                </div>
+                <div class="pricing-row highlight">
+                    <div class="pricing-service">
+                        <span class="pricing-icon">€</span>
+                        Page web simple
+                        <span class="pricing-tag">Populaire</span>
+                    </div>
+                    <div class="pricing-price">à partir de 180 €</div>
+                </div>
+                <div class="pricing-row">
+                    <div class="pricing-service">
+                        <span class="pricing-icon">€</span>
+                        Site web complet
+                    </div>
+                    <div class="pricing-price">à partir de 498 €</div>
+                </div>
+                <div class="pricing-row">
+                    <div class="pricing-service">
+                        <span class="pricing-icon">€</span>
+                        Modifications sur site existant
+                    </div>
+                    <div class="pricing-price">à partir de 100 €</div>
+                </div>
+                <div class="pricing-row">
+                    <div class="pricing-service">
+                        <span class="pricing-icon">€</span>
+                        Maintenance mensuelle
+                    </div>
+                    <div class="pricing-price">48 € / mois</div>
+                </div>
+                <div class="pricing-row">
+                    <div class="pricing-service">
+                        <span class="pricing-icon">€</span>
+                        Hébergement
+                    </div>
+                    <div class="pricing-price">19,10 € / mois</div>
+                </div>
+            </div>
+            
+            <p class="pricing-note" data-scroll>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                Les prix affichés sont indicatifs. Le devis final sera confirmé après échange.
+            </p>
+            
+            <div class="pricing-cta" data-scroll>
+                <a href="#" class="btn btn-primary btn-large" id="devisTarifBtn">
+                    <span>Obtenir un devis personnalisé</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 5: QUALITÉS ===== -->
+    <section class="features" id="qualites">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="section-tag">Pourquoi nous ?</span>
+                <h2 class="section-title">
+                    Ce qui nous <span class="text-gradient">différencie</span>
+                </h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-scroll>
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Boosté par l'IA</h3>
+                    <p class="feature-desc">L'IA nous permet de livrer une maquette en 48h et de réduire les délais de réalisation jusqu'à 30%. Vous gagnez du temps, sans compromis sur la qualité.</p>
+                </div>
+                
+                <div class="feature-card" data-scroll>
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Design moderne</h3>
+                    <p class="feature-desc">Des créations contemporaines, élégantes et adaptées à votre identité visuelle.</p>
+                </div>
+                
+                <div class="feature-card" data-scroll>
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Service personnalisé</h3>
+                    <p class="feature-desc">Un accompagnement sur-mesure et une écoute attentive de vos besoins.</p>
+                </div>
+                
+                <div class="feature-card" data-scroll>
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Support continu</h3>
+                    <p class="feature-desc">Un suivi après livraison et des conseils adaptés pour faire évoluer votre site.</p>
+                </div>
+            </div>
+            
+            <div class="features-cta" data-scroll>
+                <a href="#" class="btn btn-outline" id="devisQualitesBtn">
+                    <span>Demandez un devis</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 6: FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">
+                    Questions <span class="text-gradient">fréquentes</span>
+                </h2>
+            </div>
+            
+            <div class="faq-list" data-scroll>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Comment se déroule la création d'un site ?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous suivons un processus en 4 étapes :<br> 1) échange sur vos besoins et objectifs,<br> 2) Création d'une maquette et validation,<br> 3) Développement du site,<br> 4) Tests et mise en ligne.<br> Vous êtes impliqué à chaque étape.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quels sont les délais de réalisation ?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Une page web simple peut être livrée en 1-2 semaines. Un site complet nécessite généralement 3-4 semaines. Les délais exacts dépendent de la complexité et sont précisés dans le devis.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Le site sera-t-il adapté aux mobiles ?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument ! Tous nos sites sont conçus en "responsive design", c'est-à-dire qu'ils s'adaptent automatiquement à tous les écrans : ordinateurs, tablettes et smartphones.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Puis-je modifier le site moi-même ensuite ?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Selon la solution choisie, vous pouvez avoir accès à un back-office simple pour modifier les textes et images. Sinon, notre service de maintenance vous permet de demander des modifications à tout moment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 7: AVIS CLIENTS ===== -->
+    <section class="testimonials" id="avis">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="section-tag">Avis clients</span>
+                <h2 class="section-title">
+                    Ce que nos clients <span class="text-gradient">disent de nous</span>
+                </h2>
+            </div>
+
+            <div class="testimonials-slider" data-scroll>
+                <div class="testimonials-track" id="avisContainer">
+                    <!-- Contenu dynamique charge par JavaScript -->
+                    <div class="testimonials-loading">Chargement des avis</div>
+                </div>
+            </div>
+
+            <div class="testimonials-nav">
+                <button class="testimonial-nav-btn prev" id="testimonialPrev">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="testimonials-dots" id="testimonialDots"></div>
+                <button class="testimonial-nav-btn next" id="testimonialNext">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Bouton pour ajouter un avis -->
+            <div class="avis-cta" data-scroll>
+                <button class="btn btn-outline" id="openAvisFormBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    Donner votre avis
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MODAL FORMULAIRE AVIS ===== -->
+    <div class="modal-overlay" id="avisModal">
+        <div class="modal-content modal-avis">
+            <button class="modal-close" id="closeAvisModal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <h2>Donner votre avis</h2>
+                <p>Partagez votre experience avec nous</p>
+            </div>
+
+            <form class="avis-form" id="avisForm">
+                <div class="form-group">
+                    <label for="avisNom">Votre nom</label>
+                    <input type="text" id="avisNom" name="nom" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="avisEmail">Email</label>
+                    <input type="email" id="avisEmail" name="email" required placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Note</label>
+                    <div class="star-rating" id="starRating">
+                        <!-- Etoiles generees par JavaScript -->
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="avisCommentaire">Votre avis</label>
+                    <div class="textarea-wrapper">
+                        <textarea id="avisCommentaire" name="commentaire" required placeholder="Partagez votre experience..." maxlength="500"></textarea>
+                        <span class="char-counter" id="charCounter">0/500</span>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeAvisModal()">Annuler</button>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== MODAL AVIS DETAIL ===== -->
+    <div class="modal-overlay" id="avisDetailModal">
+        <div class="modal-content modal-avis-detail">
+            <button class="modal-close" id="closeAvisDetailModal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="avis-detail-header">
+                <div class="avis-detail-avatar" id="avisDetailAvatar">?</div>
+                <div class="avis-detail-info">
+                    <div class="avis-detail-name" id="avisDetailName">Nom</div>
+                    <div class="avis-detail-date" id="avisDetailDate">Date</div>
+                </div>
+                <div class="avis-detail-stars" id="avisDetailStars"></div>
+            </div>
+            <div class="avis-detail-content" id="avisDetailContent"></div>
+        </div>
+    </div>
+
+    <!-- ===== SECTION 8: CONTACT / CTA FINAL ===== -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="contact-wrapper" data-scroll>
+                <div class="contact-content">
+                    <span class="section-tag">Contact</span>
+                    <h2 class="contact-title">
+                        Prêt à lancer <span class="text-gradient">votre projet</span> ?
+                    </h2>
+                    <p class="contact-desc">Contactez-nous facilement pour discuter de vos besoins.</p>
+                    
+                    <div class="contact-links">
+                        <a href="mailto:upliftwebcontact@gmail.com" class="contact-link">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">upliftwebcontact@gmail.com</span>
+                            </div>
+                        </a>
+                        
+                        <a href="tel:+33633443832" class="contact-link">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Téléphone</span>
+                                <span class="contact-value">+33 6 33 44 38 32</span>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.instagram.com/upliftweb" target="_blank" rel="noopener" class="contact-link">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Instagram</span>
+                                <span class="contact-value">@upliftweb</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <h3 class="cta-title">Demandez votre devis gratuit</h3>
+                        <p class="cta-desc">Décrivez votre projet et recevez une estimation personnalisée sous 24h.</p>
+                        <a href="#" class="btn btn-primary btn-large btn-glow" id="devisContactBtn">
+                            <span>Demander un devis</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo">
+                    <span class="logo-icon">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                            <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#footerLogoGrad)"/>
+                            <path d="M10 16L14 20L22 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="footerLogoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#6366f1"/>
+                                    <stop offset="0.5" stop-color="#8b5cf6"/>
+                                    <stop offset="1" stop-color="#ec4899"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="logo-text">UpLift<span class="logo-accent">Web</span></span>
+                </a>
+                <p class="footer-tagline">Création de sites web professionnels</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#about">À propos</a>
+                <a href="#services">Services</a>
+                <a href="#tarifs">Tarifs</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+                <a href="https://www.instagram.com/upliftweb" target="_blank" rel="noopener">Instagram</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025 UpLift Web – Tous droits réservés &nbsp;|&nbsp; <a href="/mentions-legales" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Mentions légales</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== MODAL CONNEXION ===== -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-content login-modal">
+            <button class="modal-close" id="closeLoginModal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <h2>Connexion</h2>
+                <p>Accédez à votre espace personnel</p>
+            </div>
+
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" required placeholder="mot de passe">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>Se connecter</span>
+                </button>
+            </form>
+
+            <div class="modal-divider">
+                <span>ou</span>
+            </div>
+
+            <button class="btn btn-secondary btn-full" id="showRegister">
+                Créer un compte
+            </button>
+
+            <p class="login-error hidden" id="loginError"></p>
+        </div>
+    </div>
+
+    <!-- ===== MODAL INSCRIPTION ===== -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal-content login-modal">
+            <button class="modal-close" id="closeRegisterModal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <h2>Créer un compte</h2>
+                <p>Rejoignez-nous pour demander un devis</p>
+            </div>
+
+            <form class="login-form" id="registerForm">
+                <div class="form-group">
+                    <label for="regName">Nom complet</label>
+                    <input type="text" id="regName" name="name" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" name="email" required placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Mot de passe</label>
+                    <input type="password" id="regPassword" name="password" required placeholder="mot de passe" minlength="6">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>S'inscrire</span>
+                </button>
+            </form>
+
+            <button class="btn btn-secondary btn-full" id="showLogin">
+                Déjà un compte ? Se connecter
+            </button>
+
+            <p class="login-error hidden" id="registerError"></p>
+        </div>
+    </div>
+
+    <!-- ===== MODAL DEVIS RAPIDE (sans connexion) ===== -->
+    <div class="modal-overlay" id="devisModal">
+        <div class="modal-content devis-modal">
+            <button class="modal-close" id="closeDevisModal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <h2>Demander un devis</h2>
+                <p>Décrivez votre projet, nous vous répondons sous 24h</p>
+            </div>
+
+            <form class="login-form" id="devisQuickForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="devisPrenom">Prénom</label>
+                        <input type="text" id="devisPrenom" name="prenom" required placeholder="Prénom">
+                    </div>
+                    <div class="form-group">
+                        <label for="devisNomInput">Nom</label>
+                        <input type="text" id="devisNomInput" name="nom" required placeholder="Nom">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="devisEmailInput">Email</label>
+                    <input type="email" id="devisEmailInput" name="email" required placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="devisTel">Téléphone <span style="font-weight:400;color:var(--color-text-muted)">(optionnel)</span></label>
+                    <input type="tel" id="devisTel" name="telephone" placeholder="+33 6 00 00 00 00">
+                </div>
+                <div class="form-group">
+                    <label for="devisTypeSelect">Type de projet</label>
+                    <select id="devisTypeSelect" name="type_projet">
+                        <option value="site_vitrine">Page web simple (à partir de 180 €)</option>
+                        <option value="site_complet">Site web complet (à partir de 498 €)</option>
+                        <option value="modification">Modification de site existant</option>
+                        <option value="autre">Autre / Je ne sais pas encore</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="devisDescription">Description du projet</label>
+                    <textarea id="devisDescription" name="description" required rows="4"
+                        placeholder="Décrivez votre projet, vos objectifs, vos contraintes..."
+                        style="width:100%;padding:var(--spacing-sm) var(--spacing-md);background:var(--color-bg-secondary);border:1px solid var(--color-border);border-radius:var(--radius-md);color:var(--color-text);font-family:inherit;font-size:inherit;resize:vertical;transition:all var(--transition-fast)"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" id="devisSubmitBtn">
+                    <span>Envoyer ma demande</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="index.js"></script>
+    
+    <!-- Script de masquage du loader -->
+    <script>
+        function hideLoader() {
+            const loader = document.getElementById('page-loader');
+            const body = document.body;
+            
+            if (loader) {
+                loader.classList.add('hidden');
+            }
+            body.classList.remove('loading');
+        }
+        
+        if (document.readyState === 'complete') {
+            hideLoader();
+        } else {
+            window.addEventListener('load', hideLoader);
+        }
+        
+        setTimeout(hideLoader, 3000);
+    </script>
+</body>
+</html>
